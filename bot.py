@@ -12,12 +12,12 @@ from datetime import datetime, timedelta
 
 # Setup
 logging.basicConfig(level=logging.INFO)
-TOKEN = '8364493942:AAECrpHcL8kGk0QXalmX9-WaBqGqDxFiCvs'
+TOKEN = '8614324359:AAEl9bYaqtqxMR3sK5QA-xt5pi7yHNFNCFk'
 
 # ============================================
 # ROLES & LIMITS
 # ============================================
-OWNER_IDS = [7954824886]  # Owner (Unlimited attacks, can add admins)
+OWNER_IDS = [7996936195]  # Owner (Unlimited attacks, can add admins)
 DEFAULT_USER_LIMIT = 10   # Normal User daily limit
 ADMIN_LIMIT = 50          # Admin daily limit
 
